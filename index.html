@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>BSO Tid & Kostnad – Roller (GitHub strukturerad)</title>
+  <link rel="stylesheet" href="./styles/styles.css"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">BSO Tid & Kostnad</div>
+    <nav id="nav" class="nav"></nav>
+    <div class="spacer"></div>
+    <label class="vy">Vy
+      <select id="roleSel">
+        <option>Arbetare</option>
+        <option>Lagbas</option>
+        <option>Platsledare</option>
+        <option>Projektledare</option>
+        <option>Ledning</option>
+        <option>Admin</option>
+      </select>
+    </label>
+  </header>
+
+  <main class="wrap">
+    <p id="roleHint" class="muted"></p>
+    <section id="kpis" class="kpis"></section>
+    <section id="app"></section>
+  </main>
+
+  <div id="toast" class="toast">OK</div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
