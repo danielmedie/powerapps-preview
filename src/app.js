@@ -50,12 +50,15 @@ function setTab(tab){
 }
 
 function initRoleAndTab(){
-  const roleSel = $('#roleSel'); roleSel.value = store.role;
+  if (!ACCESS[store.role]) store.role = Object.keys(ACCESS)[0]; // 'Arbetare'
+  const roleSel = $('#roleSel');
+  roleSel.value = store.role;
   roleSel.addEventListener('change', ()=>{ store.role = roleSel.value; setTab(firstAllowed(store.role)); roleHint(); });
   renderNav();
   roleHint();
   setTab(store.tab);
 }
+
 
 document.addEventListener('click', (e)=>{
   const a = e.target.closest('a[data-tab]');

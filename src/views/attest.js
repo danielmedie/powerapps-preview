@@ -1,6 +1,6 @@
 import {DS, save, $, el, toast} from '../state.js';
 
-const canApproveRole = (role)=> ['Lagbas','Platsledare','Projektledare','Admin'].includes(role);
+const canApproveRole = (role) => ['Lagbas','Projektledare'].includes(role);
 
 export function viewAttest(role){
   const wrap = el('div', {class:'card'});
